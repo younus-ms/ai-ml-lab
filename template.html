@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<!-- القالب: صفحة واحدة. العناصر النائبة الأربعة تُستبدل وقت البناء (build.mjs):
+     الأنماط، محرّك المحطات (core)، مكتبة تعلّم الآلة (ml)، ثم ملفات المحطات.
+     لا يوجد أي رابط خارجي: لا خطوط من الإنترنت ولا مكتبات — الملف يعمل offline تمامًا. -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مختبر الذكاء الاصطناعي وتعلّم الآلة — AI · ML · DL Lab</title>
+<meta name="description" content="مئة محطة تدريب حقيقية: النموذج بيتدرّب جوه الصفحة والأرقام بتتغيّر قدامك. One hundred stations where the model really trains in the page. Offline, single file, Arabic + English.">
+<style>/*{{STYLES}}*/</style>
+</head>
+<body>
+<div id="app"></div>
+<noscript><div style="padding:40px;font-family:sans-serif">This lab needs JavaScript. · هذا المختبر يحتاج تشغيل JavaScript.</div></noscript>
+<!-- الترتيب مهم: core يعرّف LAB، ثم ml يضيف أدوات النماذج، ثم المحطات تسجّل نفسها. -->
+<script>/*{{CORE}}*/</script>
+<script>/*{{ML}}*/</script>
+<script>/*{{STATIONS}}*/</script>
+</body>
+</html>
